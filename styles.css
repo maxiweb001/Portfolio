@@ -411,7 +411,7 @@ body {
   width: 60%;
 }
 .progress-line.javascript span {
-  width: 50%;
+  width: 35%;
 }
 .progress-line.excel span {
   width: 70%;
@@ -440,7 +440,7 @@ body {
   content: "60%";
 }
 .progress-line.javascript span::after {
-  content: "50%";
+  content: "35%";
 }
 .progress-line.excel span::after {
   content: "70%";
@@ -943,7 +943,6 @@ form textarea {
   }
 
   .navbar a {
-    padding: 20px;
     border-radius: 1.5rem;
   }
 
